@@ -2609,7 +2609,7 @@ st.markdown(
       .stApp {{
         background:
           linear-gradient(rgba(10, 24, 18, .38), rgba(10, 24, 18, .55)),
-          url("data:image/jpeg;base64,{_BG_B64}") center top / cover no-repeat fixed;
+          url("data:image/jpeg;base64,{_BG_B64}") center 30% / cover no-repeat fixed;
       }}
       .block-container {{ padding-top: 2rem; max-width: 860px; }}
       h1 {{
@@ -2681,10 +2681,14 @@ st.markdown(
       }}
 
       /* Question buttons: Santa red, cream, gold — matching the image */
+      
       div[data-testid="stButton"] > button {{
-        width: 100%;
+        width: fit-content;
+        max-width: 100%;
+        margin: 0 auto;
+        display: block;
         white-space: normal;
-        text-align: left;
+        text-align: center;
         font-weight: 700;
         font-size: 1rem;
         line-height: 1.35;
