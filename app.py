@@ -2609,19 +2609,21 @@ st.markdown(
       .stApp {{
         background:
           linear-gradient(rgba(10, 24, 18, .38), rgba(10, 24, 18, .55)),
-          url("data:image/jpeg;base64,{_BG_B64}") center 30% / cover no-repeat fixed;
+          url("data:image/jpeg;base64,{_BG_B64}") center 10% / cover no-repeat fixed;
       }}
       .block-container {{ padding-top: 2rem; max-width: 860px; }}
       h1 {{
-        color: #fff8ec !important;
-        text-shadow: 0 2px 14px rgba(0,0,0,.75);
-      }}
-      [data-testid="stCaptionContainer"] p {{
-        color: #fff3dd !important;
-        text-shadow: 0 1px 8px rgba(0,0,0,.85);
-        font-weight: 600;
-      }}
-
+          background: rgba(0, 0, 0, .92);
+          color: #fff8ec !important;
+          text-align: center;
+          padding: .9rem 1rem;
+          border: 2px solid #d4a017;
+          border-radius: 16px;
+          letter-spacing: .04em;
+          text-shadow: 0 2px 10px rgba(0,0,0,.8);
+          box-shadow: 0 10px 26px rgba(0,0,0,.6);
+          text-transform: uppercase;
+       }}
       /* Black question field */
       div[data-testid="stTextInput"] label p {{
         color: #fff8ec !important;
