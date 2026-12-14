@@ -1,0 +1,15 @@
+{"question": "When did the Christmas tree tradition start?", "expect_source": "christmas-tree.md", "expect_refusal": false}
+{"question": "Where did the Christmas tree originate?", "expect_source": "christmas-tree.md", "expect_refusal": false}
+{"question": "How was Christmas celebrated in Canada in 1980?", "expect_source": "canada-1980.md", "expect_refusal": false}
+{"question": "When did Toronto's Santa Claus Parade begin?", "expect_source": "canada-1980.md", "expect_refusal": false}
+{"question": "Why does Santa have a Canadian postal code?", "expect_source": "canada-1980.md", "expect_refusal": false}
+{"question": "Who was St Nicholas and how did Santa Claus begin?", "expect_source": "santa-origins.md", "expect_refusal": false}
+{"question": "Which country eats KFC fried chicken at Christmas?", "expect_source": "world-celebrations.md", "expect_refusal": false}
+{"question": "How many Yule Lads visit children in Iceland?", "expect_source": "world-celebrations.md", "expect_refusal": false}
+{"question": "When did Christmas cards begin?", "expect_source": "traditions-origins.md", "expect_refusal": false}
+{"question": "Why do we hang stockings at Christmas?", "expect_source": "traditions-origins.md", "expect_refusal": false}
+{"question": "What is the Feast of the Seven Fishes?", "expect_source": "christmas-food.md", "expect_refusal": false}
+{"question": "Why is turkey eaten at Christmas dinner?", "expect_source": "christmas-food.md", "expect_refusal": false}
+{"question": "What is the stock price of Santa's workshop?", "expect_source": null, "expect_refusal": true}
+{"question": "How do I fix a leaking kitchen faucet?", "expect_source": null, "expect_refusal": true}
+{"question": "What will the weather be tomorrow in Toronto?", "expect_source": null, "expect_refusal": true}
