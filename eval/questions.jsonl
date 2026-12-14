@@ -13,3 +13,4 @@
 {"question": "What is the stock price of Santa's workshop?", "expect_source": null, "expect_refusal": true}
 {"question": "How do I fix a leaking kitchen faucet?", "expect_source": null, "expect_refusal": true}
 {"question": "What will the weather be tomorrow in Toronto?", "expect_source": null, "expect_refusal": true}
+{"question": "Why does Santa stay at the North Pole?", "expect_source": "santa-origins.md", "expect_refusal": false}
